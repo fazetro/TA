@@ -1,0 +1,15 @@
+# Git Workflow for TA 
+
+# 1. Clone the repository from GitHub (already done)
+git clone <https://github.com/fazetro/TA.git>
+
+# 2. Move project files (index.php, style.css, mail.php, users.php, db.php) into the cloned repo
+
+# 3. Stage all changes
+git add .
+
+# 4. Commit changes with a message
+git commit -m "tap"
+
+# 5. Push changes to GitHub
+git push -u origin main
